@@ -65,7 +65,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env*
 .env.example*
 
 # parcel-bundler cache files
@@ -84,8 +83,16 @@ typings/
 
 # IDE
 .idea
-.vscode
 
 dist
 /uploads
 .vercel
+
+# Environment variables & secrets (added by GitHub Guardian)
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
+config.bat
